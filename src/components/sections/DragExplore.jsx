@@ -207,11 +207,11 @@ export default function DragExplore() {
           {/* Arrow controls (always present; the only control under reduced-motion) */}
           <div className="absolute bottom-5 right-5 flex gap-2">
             <button type="button" data-cursor="hover" aria-label="Rotate left" onClick={() => nudge(-1)}
-              className="flex h-9 w-9 items-center justify-center border border-white/15 text-chrome/70 transition-colors hover:border-electric hover:text-electric">
+              className="flex h-9 w-9 items-center justify-center border border-white/15 text-chrome/70 transition-all duration-300 ease-out hover:scale-110 hover:border-electric hover:text-electric focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric">
               ←
             </button>
             <button type="button" data-cursor="hover" aria-label="Rotate right" onClick={() => nudge(1)}
-              className="flex h-9 w-9 items-center justify-center border border-white/15 text-chrome/70 transition-colors hover:border-electric hover:text-electric">
+              className="flex h-9 w-9 items-center justify-center border border-white/15 text-chrome/70 transition-all duration-300 ease-out hover:scale-110 hover:border-electric hover:text-electric focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric">
               →
             </button>
           </div>
