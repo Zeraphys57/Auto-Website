@@ -203,7 +203,7 @@ export default function Configurator() {
                     data-cursor="hover"
                     aria-pressed={variant === i}
                     onClick={() => setVariant(i)}
-                    className={`flex-1 border px-4 py-3 font-display text-xl tracking-wide transition-colors duration-300 ${
+                    className={`flex-1 border px-4 py-3 font-display text-xl tracking-wide transition-all duration-300 ease-out hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric ${
                       variant === i
                         ? 'border-electric bg-electric/10 text-chrome'
                         : 'border-white/10 text-muted hover:border-white/30 hover:text-chrome'
